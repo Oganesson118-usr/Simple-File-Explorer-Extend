@@ -76,4 +76,4 @@ No pre-compiled version has been released yet……
 ---
 
 If you like this little tool, feel free to give it a Star ⭐ ～  
-Feedback or suggestions please submit [Issues](https://github.com/yourname/SimpleFileExplorer/issues)
+Feedback or suggestions please submit [Issues](https://github.com/Oganesson118-usr/SimpleFileExplorer/issues)

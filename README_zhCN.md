@@ -76,4 +76,4 @@
 ---
 
 如果喜欢这个小工具，欢迎给个Star ⭐ ～  
-反馈或建议请提 [Issues](https://github.com/Oganesson118-usr/SimpleFileExplorer/issues)
+反馈或建议请提 [Issues](https://github.com/Oganesson118-usr/Simple-File-Explorer-Extend/issues)

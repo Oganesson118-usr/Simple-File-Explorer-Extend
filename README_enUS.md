@@ -73,6 +73,10 @@ No pre-compiled version has been released yet……
 - neo-bit-233: Original author, thanks for providing the base version.
 - You: Thank you for reading this far, welcome to provide feedback or suggestions.
 
+## ❓Other
+- About the update information:
+   - Developers usually prioritize updating the Chinese version of the update information. If the English version of the update information does not match the Chinese version, please refer to the Chinese version.
+
 ---
 
 If you like this little tool, feel free to give it a Star ⭐ ～  
